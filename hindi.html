@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+    <nav class="h-14  items-center px-6 text-sm">
+            <div class="right flex items-center space-x-4 float-end">
+            <a class="hover:underline" href="https://mail.google.com/">Gmail</a>
+            <a class="hover:underline" href="https://www.google.com/imghp?hl=en&ogbl">Images</a>
+            <a href="https://labs.google.com/search?source=hp"><img
+                    class="hover:cursor-pointer hover:rounded-full hover:bg-zinc-100 p-2" src="lab.png" alt=""></a>
+            <img class="hover:cursor-pointer hover:rounded-full hover:bg-zinc-100 p-2" src="menu.png" alt="Menu" onclick="showAlert()">
+            <span
+                class="bg-blue-600 py-2 rounded-full w-20 text-center text-white hover:bg-blue-500 hover:cursor-pointer" onclick="showAlert()">Sign
+                in</span>
+        </div>
+    </nav>
+    <div class="logo flex justify-center mt-10">
+        <img src="googlelogo.png" alt="">
+    </div>
+    <div class="search-bar flex justify-center">
+        <div
+            class="search flex items-center justify-around w-[584px] h-[46px] mt-8 px-3 border-2 border-zinc-300 rounded-full hover:shadow-lg">
+            <img class="pr-2" src="search.png" alt="">
+            <input class="w-[443.4px] h-[42px] focus:outline-none bg-transparent" id="searchBox" type="text">
+            <img class="hover:cursor-pointer p-2" src="mic.png" alt="Microphone" id="voiceSearchBtn">
+            <img class="hover:cursor-pointer p-2" src="lens.png" alt="Google Lens" onclick="showAlert()">
+        </div>
+    </div>
+    <div class="btn flex justify-center space-x-3 my-8">
+        <button class="bg-gray-50 rounded-md hover:border-2 hover:border-gray-400 h-8 w-32"
+            onclick="searchGoogle()">Google search</button>
+        <a href="https://doodles.google/"><button
+                class="bg-gray-50 rounded-md hover:border-2 hover:border-gray-400 h-8 w-44">आज मेरी किस्मत अच्छी है</button></a>
+    </div>
+    <div class="offer flex justify-center text-[13px] h-[14.625rem]">
+        Google का इस्तेमाल इन भाषाओं में किया जा सकता है:
+        <div class="pl-2 flex list-none space-x-3 text-indigo-800">
+            <a class="hover:underline hover:cursor-pointer" href="index.html">English</a>
+            <a class="hover:underline hover:cursor-pointer" href="bengali.html">বাংলা</a>
+            <a class="hover:underline hover:cursor-pointer" href="tealgu.html">తెలుగు</a>
+            <a class="hover:underline hover:cursor-pointer" href="marathi.html">मराठी</a>
+            <a class="hover:underline hover:cursor-pointer" href="tamil.html">தமிழ்</a>
+            <a class="hover:underline hover:cursor-pointer" onclick="seeAlert()" href="">ગુજરાતી</a>
+            <a class="hover:underline hover:cursor-pointer" onclick="seeAlert()" href="">ಕನ್ನಡ</a>
+            <a class="hover:underline hover:cursor-pointer" onclick="seeAlert()" href="">മലയാളം</a>
+            <a class="hover:underline hover:cursor-pointer" onclick="seeAlert()" href="">ਪੰਜਾਬੀ</a>
+        </div>
+    </div>
+    <footer class="bg-stone-50">
+        <div class="f-p-1 h-[48.4px] text-[15px] flex items-center px-8">
+            भारत
+        </div>
+        <hr>
+        <div class="f-p-2 flex items-center h-[46.8px] text-[14px] px-8">
+            <div class="f-p-2-r flex justify-start w-[728px] space-x-7">
+                <a class="hover:underline" href="https://about.google.com/">परिचय</a>
+                <a class="hover:underline" href="https://ads.google.com/">विज्ञापन</a>
+                <a class="hover:underline" href="https://www.google.com/intl/en_in/business/">व्यवसाय</a>
+                <a class="hover:underline" href="https://www.google.com/search/howsearchworks/?fg=1">Search कैसे काम करता है</a>
+            </div>
+            <div class="f-p-2-l flex justify-end w-[728px] space-x-7">
+                <a class="hover:underline" href="https://policies.google.com/privacy?hl=en-IN&fg=1">निजता</a>
+                <a class="hover:underline" href="https://policies.google.com/terms?hl=en-IN&fg=1">शर्तें</a>
+                <a class="hover:underline" onclick="showAlert()" href="#">सेटिंग</a>
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="script.js"></script>
+</html>
